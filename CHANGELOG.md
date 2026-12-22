@@ -1,5 +1,11 @@
 # sdk
 
+## 0.11.2
+
+### Patch Changes
+
+- eeb8ba4: Add the optional `authentication.email` field to `CreateMeetingBotOptions` and `UpdateMeetingBotOptions` for Zoom meetings and webinars that require a guest email before joining.
+
 ## 0.11.1
 
 ### Patch Changes

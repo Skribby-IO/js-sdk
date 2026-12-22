@@ -153,6 +153,8 @@ export type CreateMeetingBotOptions = {
   authentication?: {
     account_id?: string;
     zoom_zak_token?: string;
+    /** Optional Zoom guest email (max 254 characters) for required prejoin email fields. Does not guarantee admission. */
+    email?: string;
     always_authenticate?: boolean;
   };
 };
@@ -185,6 +187,8 @@ export type UpdateMeetingBotOptions = {
   authentication?: {
     account_id?: string;
     zoom_zak_token?: string;
+    /** Optional Zoom guest email (max 254 characters) for required prejoin email fields. Does not guarantee admission. */
+    email?: string;
     always_authenticate?: boolean;
   };
 };
